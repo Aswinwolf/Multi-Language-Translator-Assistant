@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-huggingface
+langchain-chroma
+langchain-community
+langchain-text-splitters
+sentence-transformers==5.2.0
+pypdf==6.6.0
+python-dotenv
+tf-keras==2.20.1
